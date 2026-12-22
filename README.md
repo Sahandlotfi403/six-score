@@ -1,1 +1,1 @@
-# six-score
+# manage project
